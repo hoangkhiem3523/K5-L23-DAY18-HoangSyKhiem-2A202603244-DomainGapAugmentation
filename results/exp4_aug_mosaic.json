@@ -1,0 +1,89 @@
+{
+  "name": "exp4_aug_mosaic",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ exp3, bật thêm augmentation nâng cao mosaic=0.8 để model học tốt hơn vật thể nhỏ và bị che khuất một phần.",
+    "real": 3,
+    "synth": {
+      "count": 112,
+      "night": 0,
+      "rain": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.4,
+      "mosaic": 0.8
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 112,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 108,
+  "labels": "92a03976050c",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 15,
+        "fp": 9,
+        "ap50": 59.6,
+        "recall": 45.5,
+        "precision": 62.5
+      },
+      "car": {
+        "support": 99,
+        "tp": 56,
+        "fp": 10,
+        "ap50": 68.0,
+        "recall": 56.6,
+        "precision": 84.8
+      },
+      "all": {
+        "support": 132,
+        "tp": 71,
+        "fp": 19,
+        "ap50": 63.8,
+        "recall": 53.8,
+        "precision": 78.9
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 2,
+        "ap50": 99.3,
+        "recall": 96.2,
+        "precision": 92.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 4,
+        "ap50": 99.5,
+        "recall": 97.9,
+        "precision": 92.2
+      }
+    }
+  }
+}

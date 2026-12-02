@@ -1,0 +1,24 @@
+{
+  "note": "Từ exp4, thêm augmentation offline (copies=1, style=fda, paste_car=3, paste_person=2) để đồng bộ màu synthetic sang ảnh thật và tăng mẫu vật thể nhỏ.",
+  "real": 3,
+  "synth": {"count": 112, "night": 0, "rain": 0},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.4,
+    "mosaic": 0.8
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 3,
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

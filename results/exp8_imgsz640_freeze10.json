@@ -1,0 +1,89 @@
+{
+  "name": "exp8_imgsz640_freeze10",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ so sánh exp4 (freeze=10 giữ person=59.6) và exp6 (imgsz=640 nâng car=77.9 nhưng freeze=0 làm giảm person), giữ freeze=10 kết hợp imgsz=640 và 600 bước.",
+    "real": 3,
+    "synth": {
+      "count": 112,
+      "night": 0,
+      "rain": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.4,
+      "mosaic": 0.8
+    },
+    "offline": {},
+    "iterations": 600,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 112,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 223,
+  "labels": "92a03976050c",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 16,
+        "fp": 8,
+        "ap50": 56.2,
+        "recall": 48.5,
+        "precision": 66.7
+      },
+      "car": {
+        "support": 99,
+        "tp": 75,
+        "fp": 15,
+        "ap50": 82.6,
+        "recall": 75.8,
+        "precision": 83.3
+      },
+      "all": {
+        "support": 132,
+        "tp": 91,
+        "fp": 23,
+        "ap50": 69.4,
+        "recall": 68.9,
+        "precision": 79.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 4,
+        "ap50": 99.4,
+        "recall": 100.0,
+        "precision": 86.7
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 5,
+        "ap50": 99.5,
+        "recall": 100.0,
+        "precision": 90.6
+      }
+    }
+  }
+}

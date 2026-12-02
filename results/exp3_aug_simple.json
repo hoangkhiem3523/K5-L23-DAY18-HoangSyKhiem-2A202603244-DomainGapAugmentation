@@ -1,0 +1,88 @@
+{
+  "name": "exp3_aug_simple",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giữ tập trộn ban ngày sạch từ exp2, chỉ bật augmentation đơn giản (fliplr, hsv, translate, scale) để tăng đa dạng ánh sáng và tỷ lệ vật thể.",
+    "real": 3,
+    "synth": {
+      "count": 112,
+      "night": 0,
+      "rain": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.4
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 112,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 111,
+  "labels": "92a03976050c",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 16,
+        "fp": 8,
+        "ap50": 50.2,
+        "recall": 48.5,
+        "precision": 66.7
+      },
+      "car": {
+        "support": 99,
+        "tp": 63,
+        "fp": 18,
+        "ap50": 73.8,
+        "recall": 63.6,
+        "precision": 77.8
+      },
+      "all": {
+        "support": 132,
+        "tp": 79,
+        "fp": 26,
+        "ap50": 62.0,
+        "recall": 59.8,
+        "precision": 75.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 97.5,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 2,
+        "ap50": 98.9,
+        "recall": 95.5,
+        "precision": 91.3
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 3,
+        "ap50": 98.2,
+        "recall": 95.8,
+        "precision": 93.9
+      }
+    }
+  }
+}

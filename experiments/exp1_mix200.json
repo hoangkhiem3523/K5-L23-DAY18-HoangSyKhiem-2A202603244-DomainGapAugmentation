@@ -1,0 +1,10 @@
+{
+  "note": "Trộn 30 ảnh thật (lặp 2 lần) với 200 ảnh synthetic ngẫu nhiên để kiểm tra tác động của dữ liệu mô phỏng chưa lọc.",
+  "real": 2,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

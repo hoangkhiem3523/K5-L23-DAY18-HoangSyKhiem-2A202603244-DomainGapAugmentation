@@ -1,0 +1,10 @@
+{
+  "note": "Lọc chỉ lấy 112 ảnh synthetic ban ngày không mưa sương (night=0, rain=0) trộn với ảnh thật lặp 3 lần để giảm domain gap thời tiết.",
+  "real": 3,
+  "synth": {"count": 112, "night": 0, "rain": 0},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

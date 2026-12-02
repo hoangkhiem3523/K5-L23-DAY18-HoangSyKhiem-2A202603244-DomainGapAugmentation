@@ -1,0 +1,95 @@
+{
+  "name": "exp5_offline_fda_paste",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ exp4, thêm augmentation offline (copies=1, style=fda, paste_car=3, paste_person=2) để đồng bộ màu synthetic sang ảnh thật và tăng mẫu vật thể nhỏ.",
+    "real": 3,
+    "synth": {
+      "count": 112,
+      "night": 0,
+      "rain": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.4,
+      "mosaic": 0.8
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda",
+      "paste_car": 3,
+      "paste_person": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 112,
+    "augmented": 112
+  },
+  "device": "0",
+  "train_seconds": 106,
+  "labels": "92a03976050c",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 15,
+        "fp": 11,
+        "ap50": 56.2,
+        "recall": 45.5,
+        "precision": 57.7
+      },
+      "car": {
+        "support": 99,
+        "tp": 62,
+        "fp": 19,
+        "ap50": 68.6,
+        "recall": 62.6,
+        "precision": 76.5
+      },
+      "all": {
+        "support": 132,
+        "tp": 77,
+        "fp": 30,
+        "ap50": 62.4,
+        "recall": 58.3,
+        "precision": 72.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 4,
+        "ap50": 99.0,
+        "recall": 96.2,
+        "precision": 86.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 6,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 78.6
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 10,
+        "ap50": 99.5,
+        "recall": 97.9,
+        "precision": 82.5
+      }
+    }
+  }
+}

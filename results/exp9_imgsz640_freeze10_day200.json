@@ -1,0 +1,88 @@
+{
+  "name": "exp9_imgsz640_freeze10_day200",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ exp8 (69.4 AP50), tăng tập synthetic ban ngày từ 112 lên 200 ảnh (night=0) kèm real=4 và 800 bước (giữ freeze=10, imgsz=640) để xem thêm đa dạng người ban ngày có nâng AP50 person không.",
+    "real": 4,
+    "synth": {
+      "count": 200,
+      "night": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.4,
+      "mosaic": 0.8
+    },
+    "offline": {},
+    "iterations": 800,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 120,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 280,
+  "labels": "92a03976050c",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 19,
+        "fp": 6,
+        "ap50": 72.4,
+        "recall": 57.6,
+        "precision": 76.0
+      },
+      "car": {
+        "support": 99,
+        "tp": 69,
+        "fp": 16,
+        "ap50": 80.0,
+        "recall": 69.7,
+        "precision": 81.2
+      },
+      "all": {
+        "support": 132,
+        "tp": 88,
+        "fp": 22,
+        "ap50": 76.2,
+        "recall": 66.7,
+        "precision": 80.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.0
+      }
+    }
+  }
+}

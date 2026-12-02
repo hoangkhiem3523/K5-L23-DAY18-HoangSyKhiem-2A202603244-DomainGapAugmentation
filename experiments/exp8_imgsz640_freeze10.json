@@ -1,0 +1,18 @@
+{
+  "note": "Từ so sánh exp4 (freeze=10 giữ person=59.6) và exp6 (imgsz=640 nâng car=77.9 nhưng freeze=0 làm giảm person), giữ freeze=10 kết hợp imgsz=640 và 600 bước.",
+  "real": 3,
+  "synth": {"count": 112, "night": 0, "rain": 0},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.4,
+    "mosaic": 0.8
+  },
+  "offline": {},
+  "iterations": 600,
+  "imgsz": 640,
+  "freeze": 10
+}

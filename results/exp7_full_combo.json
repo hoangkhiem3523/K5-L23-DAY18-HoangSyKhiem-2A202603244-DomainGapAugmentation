@@ -1,0 +1,95 @@
+{
+  "name": "exp7_full_combo",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Kết hợp cấu hình exp6 (imgsz=640, freeze=0, 200 synth ban ngày) với dán vật thể nhỏ offline trên ảnh thật (paste_car=3, paste_person=2) và tăng lên 1000 bước.",
+    "real": 4,
+    "synth": {
+      "count": 200,
+      "night": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.5,
+      "mosaic": 0.8
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_car": 3,
+      "paste_person": 2,
+      "brightness": 0.15,
+      "contrast": 0.15
+    },
+    "iterations": 1000,
+    "imgsz": 640,
+    "freeze": 0
+  },
+  "train_images": {
+    "real": 120,
+    "synth": 200,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 598,
+  "labels": "92a03976050c",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 13,
+        "fp": 4,
+        "ap50": 52.9,
+        "recall": 39.4,
+        "precision": 76.5
+      },
+      "car": {
+        "support": 99,
+        "tp": 66,
+        "fp": 27,
+        "ap50": 73.6,
+        "recall": 66.7,
+        "precision": 71.0
+      },
+      "all": {
+        "support": 132,
+        "tp": 79,
+        "fp": 31,
+        "ap50": 63.2,
+        "recall": 59.8,
+        "precision": 71.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.4,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 3,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 88.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 3,
+        "ap50": 99.7,
+        "recall": 97.9,
+        "precision": 94.0
+      }
+    }
+  }
+}
